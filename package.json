@@ -1,0 +1,63 @@
+{
+	"name": "@crazygl/hero-text-start-indent",
+	"version": "0.1.1",
+	"description": "Text Start Indent — Editorial-style paragraph with the first line indented and a giant drop-cap that overhangs into the margin — magazine-grade typography out of the box. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./metadata.json": "./metadata.json",
+		"./style.css": "./style.css"
+	},
+	"files": [
+		"dist",
+		"metadata.json",
+		"style.css",
+		"LICENSE"
+	],
+	"dependencies": {
+		"@crazygl/core": "^0.1.1"
+	},
+	"peerDependencies": {
+		"react": ">=18",
+		"react-dom": ">=18"
+	},
+	"license": "Apache-2.0",
+	"author": "ybouane",
+	"homepage": "https://crazygl.com/hero/text-start-indent",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/crazygl-com/hero-text-start-indent.git"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"keywords": [
+		"editorial",
+		"indent",
+		"drop-cap",
+		"typography",
+		"text-start-indent",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-text-start-indent/issues"
+	}
+}

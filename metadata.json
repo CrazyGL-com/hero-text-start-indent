@@ -1,0 +1,169 @@
+{
+  "name": "Text Start Indent",
+  "slug": "text-start-indent",
+  "version": 1,
+  "description": "Editorial-style paragraph with the first line indented and a giant drop-cap that overhangs into the margin \u2014 magazine-grade typography out of the box.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "editorial",
+    "indent",
+    "drop-cap",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1780617600000,
+  "poster": "/images/heroes/text-start-indent.png",
+  "install": {
+    "package": "@crazygl/hero-text-start-indent"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "kicker",
+            "label": "Kicker",
+            "type": "text",
+            "default": "Field notes \u2014 Issue 03"
+          },
+          {
+            "id": "body",
+            "label": "Body",
+            "type": "textarea",
+            "default": "We design products in the way a typesetter sets a page: every line earns its width, every word carries a meaning, every transition tells the reader where they are and where they're going next. Restraint is the loudest design choice we make."
+          }
+        ]
+      },
+      {
+        "label": "Layout",
+        "fields": [
+          {
+            "id": "indentSize",
+            "label": "First-line indent",
+            "type": "slider",
+            "default": 3,
+            "min": 0,
+            "max": 10,
+            "step": 0.25,
+            "unit": "em"
+          },
+          {
+            "id": "dropCap",
+            "label": "Drop-cap",
+            "type": "toggle",
+            "default": true
+          },
+          {
+            "id": "dropCapSize",
+            "label": "Drop-cap scale",
+            "type": "slider",
+            "default": 4,
+            "min": 1.5,
+            "max": 8,
+            "step": 0.25,
+            "unit": "em"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#e8e9ec"
+          },
+          {
+            "id": "kickerColor",
+            "label": "Kicker colour",
+            "type": "color",
+            "default": "#9aa1ad"
+          },
+          {
+            "id": "dropCapColor",
+            "label": "Drop-cap colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "fontSize",
+            "label": "Body font size",
+            "type": "slider",
+            "default": 28,
+            "min": 14,
+            "max": 56,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Playfair Display"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 500,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          },
+          {
+            "id": "lineHeight",
+            "label": "Line height",
+            "type": "slider",
+            "default": 1.55,
+            "min": 1.1,
+            "max": 2.2,
+            "step": 0.05
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0d1018"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+crazygl-hero[data-crazygl="text-start-indent"] crazygl-stage { position: absolute; inset: 0; z-index: 0; }
+crazygl-hero[data-crazygl="text-start-indent"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 48px 64px; }
+crazygl-hero[data-crazygl="text-start-indent"] .crazygl-tsi-wrap { max-width: 760px; }
+crazygl-hero[data-crazygl="text-start-indent"] .crazygl-tsi-kicker { font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; margin-bottom: 18px; }
+crazygl-hero[data-crazygl="text-start-indent"] .crazygl-tsi-body { margin: 0; text-align: left; hyphens: auto; }
+crazygl-hero[data-crazygl="text-start-indent"] .crazygl-tsi-dropcap { float: left; line-height: 0.82; margin-right: 12px; margin-top: 8px; padding-right: 4px; }
